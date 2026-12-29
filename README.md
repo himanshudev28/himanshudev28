@@ -126,11 +126,11 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/himanshudev28/playcircle">
+  <a href="https://seat-sync-five.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-playcircle-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-playcircle-light.svg" />
-      <img src="./assets/card-playcircle-dark.svg" alt="PlayCircle — Real-time watch-together web app" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-seatsync-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-seatsync-light.svg" />
+      <img src="./assets/card-seatsync-dark.svg" alt="SeatSync — Event ticketing SaaS with interactive seat maps" width="49%" />
     </picture>
   </a>
   <a href="https://dayfold-nine.vercel.app">

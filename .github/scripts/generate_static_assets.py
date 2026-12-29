@@ -298,7 +298,7 @@ def render_terminal(t: dict, mode: str) -> str:
   <g class="mono" font-size="12.8">
     <text x="26" y="68" xml:space="preserve"><tspan fill="{t['emerald']}" font-weight="700">➜</tspan>  <tspan fill="{t['cyan']}" font-weight="600">~</tspan>  <tspan fill="{t['text']}">cat profile.json</tspan></text>
     <text x="26" y="94" xml:space="preserve"><tspan fill="{t['dim']}">{{ </tspan><tspan fill="{t['indigo']}">"role"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['text_sub']}">"Full-Stack, macOS &amp; Android Developer"</tspan><tspan fill="{t['dim']}">, </tspan><tspan fill="{t['indigo']}">"edu"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['text_sub']}">"B.Tech CSE '26 · Invertis (8.5 CGPA)"</tspan><tspan fill="{t['dim']}">,</tspan></text>
-    <text x="42" y="119" xml:space="preserve"><tspan fill="{t['indigo']}">"shipping"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['emerald']}">["DroidDock", "OneBuds", "Dayfold", "PlayCircle", "FastDrop", "Kharcha"]</tspan><tspan fill="{t['dim']}">,</tspan></text>
+    <text x="42" y="119" xml:space="preserve"><tspan fill="{t['indigo']}">"shipping"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['emerald']}">["DroidDock", "OneBuds", "Dayfold", "SeatSync", "FastDrop", "Kharcha"]</tspan><tspan fill="{t['dim']}">,</tspan></text>
     <text x="42" y="144" xml:space="preserve"><tspan fill="{t['indigo']}">"principles"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['text_sub']}">["Local-first", "Zero bloat", "Native feel", "End-to-end ownership"]</tspan><tspan fill="{t['dim']}">,</tspan></text>
     <text x="42" y="169" xml:space="preserve"><tspan fill="{t['indigo']}">"learning"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['amber']}">["System Design", "Distributed Backends", "Cloud Architecture"]</tspan><tspan fill="{t['dim']}">,</tspan></text>
     <text x="42" y="194" xml:space="preserve"><tspan fill="{t['indigo']}">"motto"</tspan><tspan fill="{t['dim']}">: </tspan><tspan fill="{t['text_sub']}">"First solve the problem, then write the code."</tspan><tspan fill="{t['dim']}"> }}</tspan></text>
@@ -356,20 +356,15 @@ def _card_shell(
       .pkt2 {{ animation: pkt 2.2s linear infinite 1.1s; }}
       .wave1 {{ animation: wave 2.8s ease-out infinite; transform-origin: 356px 56px; }}
       .wave2 {{ animation: wave 2.8s ease-out infinite 1.0s; transform-origin: 356px 56px; }}
-      .eq1 {{ animation: eq 1.1s ease-in-out infinite; transform-origin: center bottom; transform-box: fill-box; }}
-      .eq2 {{ animation: eq 0.9s ease-in-out infinite 0.2s; transform-origin: center bottom; transform-box: fill-box; }}
-      .eq3 {{ animation: eq 1.3s ease-in-out infinite 0.4s; transform-origin: center bottom; transform-box: fill-box; }}
-      .eq4 {{ animation: eq 1.0s ease-in-out infinite 0.1s; transform-origin: center bottom; transform-box: fill-box; }}
-      .eq5 {{ animation: eq 1.2s ease-in-out infinite 0.3s; transform-origin: center bottom; transform-box: fill-box; }}
-      .playhead {{ animation: playhead 4.2s linear infinite; }}
+      .seat-sel {{ animation: seatPulse 2.4s ease-in-out infinite; }}
+      .seat-sel2 {{ animation: seatPulse 2.4s ease-in-out infinite 1.2s; }}
       .dial {{ animation: dial 9s linear infinite; transform-origin: 360px 58px; }}
       @keyframes pkt {{ 0% {{ opacity: 0; transform: translateX(0px); }} 20% {{ opacity: 1; }} 80% {{ opacity: 1; }} 100% {{ opacity: 0; transform: translateX(30px); }} }}
       @keyframes wave {{ 0% {{ transform: scale(0.75); opacity: 0.75; }} 100% {{ transform: scale(1.65); opacity: 0; }} }}
-      @keyframes eq {{ 0%,100% {{ transform: scaleY(0.35); }} 50% {{ transform: scaleY(1); }} }}
-      @keyframes playhead {{ 0% {{ transform: translateX(0px); }} 100% {{ transform: translateX(62px); }} }}
+      @keyframes seatPulse {{ 0%,100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
       @keyframes dial {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
       @media (prefers-reduced-motion: reduce) {{
-        .pkt,.pkt2,.wave1,.wave2,.eq1,.eq2,.eq3,.eq4,.eq5,.playhead,.dial {{ animation: none; }}
+        .pkt,.pkt2,.wave1,.wave2,.seat-sel,.seat-sel2,.dial {{ animation: none; }}
       }}
     </style>
   </defs>
@@ -454,29 +449,43 @@ def render_flagship_cards(t: dict, mode: str) -> None:
         ),
     )
 
-    # 3. PlayCircle
-    ill_playcircle = f"""
-      <g transform="translate(318, 28)">
-        <rect x="0" y="0" width="84" height="48" rx="8" fill="{t['pill_bg']}" stroke="{t['emerald']}" stroke-width="1.4"/>
-        <!-- Animated equalizer -->
-        <rect class="eq1" x="18" y="16" width="5" height="16" rx="2.5" fill="{t['emerald']}"/>
-        <rect class="eq2" x="28" y="11" width="5" height="21" rx="2.5" fill="{t['cyan']}"/>
-        <rect class="eq3" x="38" y="14" width="5" height="18" rx="2.5" fill="{t['indigo']}"/>
-        <rect class="eq4" x="48" y="9" width="5" height="23" rx="2.5" fill="{t['emerald']}"/>
-        <rect class="eq5" x="58" y="15" width="5" height="17" rx="2.5" fill="{t['cyan']}"/>
-        <!-- Synced playhead bar -->
-        <rect x="11" y="39" width="62" height="3" rx="1.5" fill="{t['border']}"/>
-        <circle class="playhead" cx="11" cy="40.5" r="3.2" fill="{t['emerald']}"/>
+    # 3. SeatSync
+    seat_rows = []
+    # 3 rows × 5 seats inside a crisp rounded theater/venue mini-panel
+    seat_states = [
+        ("av", "bk", "sel", "sel", "av"),
+        ("bk", "bk", "av", "sel2", "bk"),
+        ("av", "av", "bk", "bk", "av"),
+    ]
+    for ri, row in enumerate(seat_states):
+        sy = 15 + ri * 11
+        for ci, st in enumerate(row):
+            sx = 13 + ci * 12
+            if st == "bk":
+                seat_rows.append(f'<rect x="{sx}" y="{sy}" width="8.5" height="7.5" rx="2" fill="{t["border"]}"/>')
+            elif st == "sel":
+                seat_rows.append(f'<rect class="seat-sel" x="{sx}" y="{sy}" width="8.5" height="7.5" rx="2" fill="{t["emerald"]}"/>')
+            elif st == "sel2":
+                seat_rows.append(f'<rect class="seat-sel2" x="{sx}" y="{sy}" width="8.5" height="7.5" rx="2" fill="{t["cyan"]}"/>')
+            else:
+                seat_rows.append(f'<rect x="{sx}" y="{sy}" width="8.5" height="7.5" rx="2" fill="{t["pill_bg"]}" stroke="{t["emerald"]}" stroke-opacity="0.55" stroke-width="0.9"/>')
+
+    ill_seatsync = f"""
+      <g transform="translate(318, 25)">
+        <rect x="0" y="0" width="84" height="52" rx="8" fill="{t['pill_bg']}" stroke="{t['emerald']}" stroke-width="1.4"/>
+        <!-- Stage arc -->
+        <path d="M16 9 Q42 4 68 9" stroke="{t['emerald']}" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        {"".join(seat_rows)}
       </g>
     """
     write_svg(
-        f"card-playcircle-{mode}.svg",
+        f"card-seatsync-{mode}.svg",
         _card_shell(
-            t, mode, "playcircle", "REAL-TIME WEB", "emerald",
-            "PlayCircle", "Watch videos together, frame-synced",
-            "Server-owned playhead, chat timecodes, polls,",
-            "WebRTC calls, screen share & watch queue.",
-            ["Next.js 16", "Socket.IO", "WebRTC"], "Source ↗", "emerald", ill_playcircle,
+            t, mode, "seatsync", "FULL-STACK SAAS", "emerald",
+            "SeatSync", "Event ticketing & live seat maps",
+            "Interactive seat tiers, OAuth + JWT auth,",
+            "QR tickets, /demo mode & admin stats.",
+            ["React", "Node.js", "MongoDB"], "Live Demo ↗", "emerald", ill_seatsync,
         ),
     )
 
