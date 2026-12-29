@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" fill="none" role="img" aria-label="Footer — thanks for visiting">
+  <defs>
+    <clipPath id="footClip-dark"><rect x="0" y="0" width="900" height="108" rx="16"/></clipPath>
+    <linearGradient id="footLine-dark" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .drift { animation: drift 10s ease-in-out infinite; }
+      .drift2 { animation: drift2 13s ease-in-out infinite; }
+      @keyframes drift { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(-28px); } }
+      @keyframes drift2 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(24px); } }
+      @media (prefers-reduced-motion: reduce) { .drift,.drift2 { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip-dark)">
+    <rect x="0" y="0" width="900" height="108" fill="#0B0F1A"/>
+    <path class="drift" d="M-40 60 Q 140 20 340 58 T 740 52 T 980 56 L 980 120 L -40 120 Z" fill="#13203A" opacity="0.8"/>
+    <path class="drift2" d="M-40 72 Q 180 38 400 72 T 820 62 T 980 70 L 980 120 L -40 120 Z" fill="#0F1930" opacity="0.9"/>
+    <path d="M0 86 Q 225 66 450 86 T 900 84 L 900 108 L 0 108 Z" fill="#0B1222"/>
+    <line x1="0" y1="1.5" x2="900" y2="1.5" stroke="url(#footLine-dark)" stroke-width="1.5"/>
+    <text x="450" y="42" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">Thanks for stopping by — let's build something fast, thoughtful &amp; reliable.</text>
+    <text x="450" y="68" text-anchor="middle" class="mono" font-size="11.5" fill="#64748B">crafted with pure SVG + GitHub Actions  ·  adapts automatically to Light &amp; Dark mode</text>
+  </g>
+</svg>

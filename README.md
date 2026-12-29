@@ -1,147 +1,385 @@
-<!-- Header -->
+<!-- Animated Dual-Theme Hero -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Himanshu%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20B.Tech%20CSE%20%2726&descAlignY=58&descSize=18" alt="Himanshu Singh" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Himanshu Singh — Product-minded engineer shipping across Web, macOS & Android" width="100%" />
+  </picture>
+</p>
+
+<!-- Quick Action Buttons -->
+<p align="center">
+  <a href="https://linkedin.com/in/himanshu2807"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:himanshu28071994@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+  <a href="https://himanshudev28.github.io/DroidDockWebsite/"><img src="https://img.shields.io/badge/Flagship_App-DroidDock-0284C7?style=for-the-badge&logo=apple&logoColor=white" alt="DroidDock" /></a>
+  <a href="https://github.com/himanshudev28?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=himanshudev28&label=Views&color=0891B2&style=for-the-badge" alt="Profile views" />
+</p>
+
+<!-- Jump Navigation -->
+<p align="center">
+  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#featured-work"><b>Showcase</b></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><b>Stack</b></a> &nbsp;·&nbsp;
+  <a href="#experience"><b>Experience</b></a> &nbsp;·&nbsp;
+  <a href="#telemetry"><b>Telemetry</b></a> &nbsp;·&nbsp;
+  <a href="#roadmap"><b>2026 Goals</b></a> &nbsp;·&nbsp;
+  <a href="#connect"><b>Connect</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/himanshudev28">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+scalable+web+apps+with+React+%26+Next.js;Shipping+native+apps+for+macOS+%26+Android;Node.js+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+Rust;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</p>
+
+## About
+
+I'm **Himanshu Singh**, a **B.Tech CSE graduate (2026, CGPA 8.5)** from Invertis University based in **Gorakhpur, India**. I love owning products end to end — from crisp interfaces and motion, down to APIs, databases, Bluetooth protocols, and native macOS & Android apps.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+    <img src="./assets/terminal-dark.svg" alt="Interactive terminal profile of Himanshu Singh" width="100%" />
+  </picture>
+</p>
+
+<!-- Interactive Choose-Your-Path Explorer -->
+<details>
+<summary><b>🧭 Choose your path — Hiring Manager / Recruiter?</b> <i>(click to expand)</i></summary>
+<br/>
+
+- **Snapshot:** Full-Stack, macOS & Android engineer · B.Tech CSE '26 (**8.5 CGPA**) · Available for **SWE / Full-Stack / Frontend** roles
+- **Experience:** Frontend Web Dev Intern (**Elevatifier Pvt Ltd**), AI Azure Intern (**Microsoft × Edunet**), Full-Stack Intern (**EduSkills**)
+- **Proof of work:** Built and shipped a native SwiftUI + Rust macOS/Android bridge ([DroidDock](https://github.com/himanshudev28/MacDroid)), a zero-dependency BLE macOS app ([OneBuds](https://github.com/himanshudev28/OneBuds)), and multiple full-stack SaaS apps ([SeatSync](https://seat-sync-five.vercel.app/), [Dayfold](https://dayfold-nine.vercel.app), [Folio](https://book-flip-folio.vercel.app))
+- **Fastest way to reach me:** [himanshu28071994@gmail.com](mailto:himanshu28071994@gmail.com) · [LinkedIn](https://linkedin.com/in/himanshu2807)
+
+</details>
+
+<details>
+<summary><b>⚙️ Choose your path — Developer / Curious Builder?</b> <i>(click to expand)</i></summary>
+<br/>
+
+A few engineering choices I'm proud of across recent repos:
+- **Native over bloat:** [DroidDock](https://github.com/himanshudev28/MacDroid) evolved from Electron → Tauri → **pure SwiftUI on a Rust core** for a tiny `.dmg` with no bundled browser.
+- **Honest hardware state:** [OneBuds](https://github.com/himanshudev28/OneBuds) only updates a setting after the earbuds acknowledge the command **and** a read-back confirms it (~2.2 MB binary, zero dependencies).
+- **Offline & private by default:** [FastDrop](https://github.com/himanshudev28/FastDrop) hits ~46 MB/s over 5 GHz Wi-Fi Direct with a single library (ZXing); [Kharcha](https://github.com/himanshudev28/kharcha) classifies bank SMS & UPI alerts with a ~200 KB on-device model.
+- **Server-owned sync:** [PlayCircle](https://github.com/himanshudev28/playcircle) broadcasts authoritative room time every 3s so late joiners land on the exact frame.
+
+</details>
+
+<details>
+<summary><b>🗝️ Interactive Easter Egg — <code>cat secrets.txt</code></b> <i>(don't peek)</i></summary>
+<br/>
+
+> *"First solve the problem, then write the code."*
+
+Quick trivia about my open-source projects — click to reveal!
+
+<details>
+<summary>Q: How many external runtime dependencies does <b>FastDrop</b> ship for Android file transfers?</summary>
+<br/>
+<b>Just 1</b> — ZXing for QR code pairing. No AndroidX, no cloud, runs all the way back to Android 5.0!
+</details>
+
+<details>
+<summary>Q: How big is the stripped binary of <b>OneBuds</b> on macOS?</summary>
+<br/>
+About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dependencies.
+</details>
+
+<details>
+<summary>Q: What does <b>Folio</b> send to a backend server when you open a PDF?</summary>
+<br/>
+<b>Nothing.</b> Everything runs locally in your browser via <code>pdf.js</code> with page-turn physics and PWA offline support.
+</details>
+
+</details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</p>
+
+## Featured Work
+
+<p align="center">
+  <a href="https://github.com/himanshudev28/MacDroid">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-droiddock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-droiddock-light.svg" />
+      <img src="./assets/card-droiddock-dark.svg" alt="DroidDock — Native Android to Mac bridge" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/himanshudev28/OneBuds">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-onebuds-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-onebuds-light.svg" />
+      <img src="./assets/card-onebuds-dark.svg" alt="OneBuds — Native macOS earbuds controller" width="49%" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/himanshudev28/playcircle">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-playcircle-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-playcircle-light.svg" />
+      <img src="./assets/card-playcircle-dark.svg" alt="PlayCircle — Real-time watch-together web app" width="49%" />
+    </picture>
+  </a>
+  <a href="https://dayfold-nine.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dayfold-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dayfold-light.svg" />
+      <img src="./assets/card-dayfold-dark.svg" alt="Dayfold — Calm 8-view daily planner" width="49%" />
+    </picture>
   </a>
 </p>
 
+### Explore All Projects by Category
+
+<details open>
+<summary><b>🌐 Web Apps &amp; SaaS</b> — <i>8 projects · live demos included</i></summary>
+<br/>
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **Dayfold** | Interactive 8-view daily planner with 60fps drag-and-drop, mood & habits, goals & themes | `Next.js 15` `React 19` `Framer` | [Code](https://github.com/himanshudev28/dayfold) · [Live](https://dayfold-nine.vercel.app) |
+| **PlayCircle** | Frame-synced watch-together rooms with chat timecodes, polls, WebRTC calls & screen share | `Next.js 16` `Socket.IO` `WebRTC` | [Code](https://github.com/himanshudev28/playcircle) |
+| **SeatSync** | Event ticketing SaaS with interactive seat map, Google OAuth + JWT, QR tickets & revenue dashboard | `React` `TS` `Node.js` `MongoDB` | [Code](https://github.com/himanshudev28/seat-sync) · [Live](https://seat-sync-five.vercel.app/) |
+| **ChapterWave** | AI-powered eBook studio with drafting, drag-and-drop chapters, Markdown editor & PDF export | `React` `TS` `Supabase` `Zustand` | [Code](https://github.com/himanshudev28/chapterwave) · [Live](https://inkwell-spark-64.lovable.app/) |
+| **Folio** | Local-first PDF reader with real page-turn physics, highlights, notes & pen (zero uploads) | `React` `pdf.js` `Tailwind v4` `PWA` | [Code](https://github.com/himanshudev28/BookFlip-Folio-) · [Live](https://book-flip-folio.vercel.app) |
+| **PurePlay** | Fast, ad-free music player crafted for clean, uninterrupted listening | `React` `Vite` `TypeScript` | [Code](https://github.com/himanshudev28/PurePlay) · [Live](https://pure-play-pearl.vercel.app/) |
+| **AlgoVault** | Revision-first DSA tracker built for placement & interview preparation | `Next.js 16` `Tailwind v4` `Neon` | [Code](https://github.com/himanshudev28/AlgoVault) · [Live](https://algo-vault-liard.vercel.app) |
+| **Fried & Crispy** | Modern responsive restaurant storefront deployed on Vercel | `React` `TypeScript` | [Code](https://github.com/himanshudev28/friedandcrispy) · [Live](https://friedandcrispy.vercel.app) |
+
+</details>
+
+<details>
+<summary><b>🍎 macOS &amp; Cross-Device Native</b> — <i>3 projects</i></summary>
+<br/>
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **DroidDock / MacDroid** | Native Android ↔ Mac bridge: clipboard, notifications, files, SMS, calls, mirror & camera over LAN | `SwiftUI` `Rust` `Kotlin` | [Code](https://github.com/himanshudev28/MacDroid) · [Site](https://himanshudev28.github.io/DroidDockWebsite/) |
+| **OneBuds** | Lightweight macOS menu-bar controller for OnePlus, OPPO & realme earbuds over Bluetooth | `Swift 6` `SwiftUI` `BLE` | [Code](https://github.com/himanshudev28/OneBuds) |
+| **MacPilot** | macOS menu-bar AI assistant that drives apps via Accessibility (`mpctl`) using your Claude Code login | `Swift` `Accessibility` `CLI` | [Code](https://github.com/himanshudev28/name-clicky) |
+
+</details>
+
+<details>
+<summary><b>📱 Android — Offline &amp; Privacy-First</b> — <i>4 projects</i></summary>
+<br/>
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **FastDrop** | Offline file sharing (~46 MB/s) across Android, Android TV (D-pad), macOS & any browser via QR | `Kotlin` `Wi-Fi Direct` `ZXing` | [Code](https://github.com/himanshudev28/FastDrop) |
+| **Kharcha** | Private Indian expense tracker reading bank SMS & UPI notifications with on-device classification | `Kotlin` `Compose` `On-device ML` | [Code](https://github.com/himanshudev28/kharcha) |
+| **Pravah** | Offline Android charging & battery meter with charge-limit-aware ETA & pure JVM engine tests | `Kotlin` `Compose` `Gradle` | [Code](https://github.com/himanshudev28/pravah) |
+| **TaskNexus Mobile** | All-in-one productivity suite: PDF merge/compress/edit, image utilities & scheduling | `React Native` `Expo` `TS` | [Code](https://github.com/himanshudev28/TaskNexusMobile) |
+
+</details>
+
+<details>
+<summary><b>🤖 AI, ML &amp; Automation</b> — <i>2 projects</i></summary>
+<br/>
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **Plant Disease Detector** | CNN diagnosing plant leaf diseases with ~92% test accuracy and interactive web UI | `Python` `TensorFlow` `Streamlit` | [Code](https://github.com/himanshudev28/plant_disease_detector) |
+| **Job Hunter Automation** | Daily workflow fetching remote engineering jobs and sending digests straight to Telegram | `Python` `GitHub Actions` | [Code](https://github.com/himanshudev28/job-hunter-automation) |
+
+</details>
+
+<details>
+<summary><b>🕒 Recently Pushed</b> — <i>auto-updated daily via GitHub Actions</i></summary>
+<br/>
+
+<!-- RECENT:START -->
+| Repo | Language | Summary | Updated |
+| :--- | :--- | :--- | :---: |
+| [**friedandcrispy**](https://github.com/himanshudev28/friedandcrispy) | `TypeScript` | Active repository — open to explore code and README. | Dec 29 |
+| [**DroidDockWebsite**](https://github.com/himanshudev28/DroidDockWebsite) | `TypeScript` | Active repository — open to explore code and README. | Dec 29 |
+| [**MacDroid**](https://github.com/himanshudev28/MacDroid) | `Rust` | DroidDock: your Android phone on your Mac. Notifications, clipboard, files, messa… | Dec 29 |
+| [**dayfold**](https://github.com/himanshudev28/dayfold) | `TypeScript` | Interactive daily planner web app built with Next.js 15, TypeScript, Tailwind CSS… | Dec 27 |
+| [**FastDrop**](https://github.com/himanshudev28/FastDrop) | `Kotlin` | ⚡ Fast offline file sharing between Android phones, Android TVs and any browser —… | Dec 25 |
+| [**kharcha**](https://github.com/himanshudev28/kharcha) | `Kotlin` | Kharcha: private, offline expense tracker for India. Reads bank SMS and UPI app n… | Dec 24 |
+<!-- RECENT:END -->
+
+</details>
+
 <p align="center">
-  <a href="https://linkedin.com/in/himanshu2807"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:himanshu28071994@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/himanshudev28?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-  <img src="https://komarev.com/ghpvc/?username=himanshudev28&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-I'm a **B.Tech CSE graduate (2026)** from Invertis University and a **full-stack developer**. I like building products end to end, from the UI down to the APIs, databases and native apps underneath.
-
-- 🔭 Building **[DroidDock / MacDroid](https://github.com/himanshudev28/MacDroid)**, which syncs your Android phone with your Mac over local Wi‑Fi
-- 🎧 Shipped **[OneBuds](https://github.com/himanshudev28/OneBuds)**, a native macOS menu-bar app for OnePlus, OPPO and realme earbuds
-- 🌱 Currently learning **backend engineering, system design and cloud**
-- 📚 Solving **DSA** problems regularly (and tracking them with [AlgoVault](https://github.com/himanshudev28/AlgoVault))
-- 📍 Based in **Bareilly, India**
-- 💬 Ask me about **React, Next.js, Node.js or Java**
-- ⚡ Fun fact: *"First solve the problem, then write the code."*
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
-  <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp,rust,kotlin,swift,html,css&perline=10" alt="Languages" />
+  <sub><b>LANGUAGES</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=dark" alt="Languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <b>Frontend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,redux,vite&perline=10" alt="Frontend" />
+  <sub><b>WEB FRONTEND</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=dark" alt="Frontend" />
+  </picture>
 </p>
 
 <p align="center">
-  <b>Backend, Databases & Desktop</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase,firebase,prisma,tauri,electron&perline=10" alt="Backend" />
+  <sub><b>BACKEND, DATA &amp; NATIVE</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=dark" alt="Backend and Native" />
+  </picture>
 </p>
 
 <p align="center">
-  <b>Tools & Platforms</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,docker,figma,androidstudio,linux&perline=10" alt="Tools" />
+  <sub><b>TOOLS &amp; INFRASTRUCTURE</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=dark" alt="Tools and Infrastructure" />
+  </picture>
 </p>
 
----
+<details>
+<summary><b>🧠 How I pick tools for a new build</b> <i>(click to expand)</i></summary>
+<br/>
 
-## 🚀 Featured Projects
+| When I'm building… | Go-to Stack | Why |
+| :--- | :--- | :--- |
+| Fast web product / SaaS | `Next.js` · `TypeScript` · `Tailwind v4` · `Postgres` | Great DX, SEO, type safety end-to-end |
+| Real-time collaborative apps | `Socket.IO` · `WebRTC` · `Node.js` | Low-latency state sync + peer media |
+| Lightweight macOS utility | `Swift 6` · `SwiftUI` · (optional `Rust` core) | Native HIG polish, tiny footprint, instant launch |
+| Offline-first Android app | `Kotlin` · `Jetpack Compose` · local storage | Reliable without internet, full privacy |
+
+</details>
 
 <p align="center">
-  <a href="https://github.com/himanshudev28/MacDroid"><img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshudev28&repo=MacDroid&theme=tokyonight&hide_border=true&border_radius=10" alt="MacDroid" /></a>
-  <a href="https://github.com/himanshudev28/OneBuds"><img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshudev28&repo=OneBuds&theme=tokyonight&hide_border=true&border_radius=10" alt="OneBuds" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
 </p>
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| 🔗 **[DroidDock / MacDroid](https://github.com/himanshudev28/MacDroid)** | Clipboard, notifications, files, messages, calls, screen mirroring and camera between Android and Mac over local Wi‑Fi | Tauri 2 · Rust · Kotlin · TypeScript |
-| 🎧 **[OneBuds](https://github.com/himanshudev28/OneBuds)** | macOS menu-bar controller for OnePlus, OPPO and realme earbuds, with no phone or account needed | Swift 6 · SwiftUI |
-| 🎟️ **[SeatSync](https://github.com/himanshudev28/seat-sync)** · [Live](https://seat-sync-five.vercel.app/) | Event ticketing SaaS with interactive seat booking, Google OAuth + JWT, QR tickets and an admin revenue dashboard | React · TypeScript · Node.js · MongoDB |
-| 🎵 **[PurePlay](https://github.com/himanshudev28/PurePlay)** · [Live](https://pure-play-pearl.vercel.app/) | Free, ad-free music player built for clean, uninterrupted listening | React · Vite · TypeScript |
-| 📚 **[ChapterWave](https://github.com/himanshudev28/chapterwave)** · [Live](https://inkwell-spark-64.lovable.app/) | AI-powered eBook writing SaaS with AI drafting, drag-and-drop chapters, a Markdown editor, analytics and PDF/Markdown export | React · TypeScript · Supabase · Zustand |
-| 📖 **[Folio](https://github.com/himanshudev28/BookFlip-Folio-)** · [Live](https://book-flip-folio.vercel.app) | Local-first PDF reader that turns documents into real books with page-turn physics, highlights, notes and pen. No account, nothing leaves your device | React · pdf.js · Tailwind v4 · PWA |
-| ⚡ **[AlgoVault](https://github.com/himanshudev28/AlgoVault)** | Revision-first DSA tracker built for placement prep | Next.js 16 · Tailwind v4 · Neon Postgres |
-| 📱 **[TaskNexus Mobile](https://github.com/himanshudev28/TaskNexusMobile)** | All-in-one productivity app: PDF merge, compress and edit, image tools, scheduling | React Native · Expo |
-| 🌿 **[Plant Disease Detector](https://github.com/himanshudev28/plant_disease_detector)** | CNN that diagnoses plant diseases from leaf images (~92% test accuracy) | Python · TensorFlow · Streamlit |
-| 🤖 **[Job Hunter Automation](https://github.com/himanshudev28/job-hunter-automation)** | Fetches remote job postings daily and sends them to Telegram | Python · GitHub Actions |
-| 🍔 **[Fried & Crispy](https://github.com/himanshudev28/friedandcrispy)** | Modern, responsive restaurant website deployed on Vercel | React · TypeScript |
-
----
-
-## 💼 Experience
+## Experience
 
 <details open>
 <summary><b>Frontend Web Developer Intern</b> · Elevatifier Pvt Ltd</summary>
 <br/>
 
-- Built responsive interfaces with React.js and Tailwind CSS
-- Integrated APIs and improved the user experience
-- Collaborated using GitHub and modern team workflows
+- Built responsive, accessible interfaces with **React.js** and **Tailwind CSS**
+- Integrated REST APIs and sharpened interaction performance & UX polish
+- Collaborated through pull requests, code reviews, and modern GitHub workflows
 </details>
 
 <details>
 <summary><b>AI Azure Intern</b> · Microsoft × Edunet Foundation</summary>
 <br/>
 
-- Learned Azure AI Services and machine learning fundamentals
-- Explored cloud-based AI solutions
+- Explored **Azure AI Services** and applied machine learning fundamentals
+- Designed cloud-backed AI prototypes and evaluation workflows
 </details>
 
 <details>
 <summary><b>Full Stack Developer Intern</b> · EduSkills</summary>
 <br/>
 
-- Developed responsive web applications with HTML, CSS and JavaScript
-- Completed real-world development assignments
+- Shipped responsive web applications with **HTML, CSS, and JavaScript**
+- Delivered end-to-end practical assignments on tight timelines
 </details>
 
----
+<br/>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=himanshudev28&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshudev28&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=himanshudev28&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-</p>
-
----
-
-## 🏆 Achievements
-
+**Highlights &amp; Recognition**
+- 🎓 B.Tech in Computer Science &amp; Engineering — **CGPA 8.5** (Invertis University, '26)
 - 🥈 **Second Prize**, Robo Rumble
-- 👨‍💻 **Tech Committee Member**
-- 🤖 Completed the **Microsoft AI Azure Internship**
-- 🎨 Contributed to UI/UX and digital content projects
-- 🎓 B.Tech CSE, **CGPA 8.5**
-
-## 🎯 2026 Goals
-
-- [ ] Launch a SaaS product
-- [ ] Contribute to open source
-- [ ] Master backend engineering & system design
-- [ ] Land a top software development role
-
----
+- 👨‍💻 **Tech Committee Member** &amp; UI/UX / digital content contributor
+- 🤖 Completed the **Microsoft × Edunet AI Azure Internship**
 
 <p align="center">
-  <i>⭐ Thanks for visiting! Feel free to explore my repos or reach out.</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</p>
+
+## Telemetry
+
+<sub><i>100% self-hosted SVG dashboards generated directly from GitHub's GraphQL API — zero third-party outages, auto-refreshed daily via GitHub Actions.</i></sub>
+
+<br/><br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" alt="GitHub Telemetry Overview" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+    <img src="./assets/languages-dark.svg" alt="Language Footprint" width="49%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img src="./assets/activity-dark.svg" alt="52-week contribution heatmap and weekly velocity" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</p>
+
+## Roadmap
+
+- [ ] Launch a flagship SaaS product publicly
+- [ ] Contribute meaningfully to major open-source repos
+- [ ] Go deeper into backend engineering &amp; distributed system design
+- [ ] Join a high-bar software engineering team in 2026
+
+## Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/himanshu2807"><img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:himanshu28071994@gmail.com"><img src="https://img.shields.io/badge/himanshu28071994@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/himanshudev28/MacDroid"><img src="https://img.shields.io/badge/Star_DroidDock-FBBF24?style=for-the-badge&logo=github&logoColor=0F172A" alt="Star DroidDock" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-dark.svg" alt="Thanks for visiting" width="100%" />
+  </picture>
 </p>

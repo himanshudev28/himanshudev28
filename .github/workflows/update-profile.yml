@@ -1,0 +1,45 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    # Refresh daily at 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate_live_cards.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live telemetry SVGs and recent feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_live_cards.py
+
+      - name: Commit & push updates
+        run: |
+          if git diff --quiet; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg assets/languages-*.svg assets/activity-*.svg README.md
+          git commit -m "chore: refresh live GitHub telemetry"
+          git push

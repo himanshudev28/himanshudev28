@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" fill="none" role="img" aria-label="Interactive terminal profile of Himanshu Singh">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .term-glow { animation: glowShift 6s ease-in-out infinite; }
+      .cursor { animation: blink 1.05s steps(1, end) infinite; }
+      @keyframes glowShift { 0%,100% { opacity: 0.14; } 50% { opacity: 0.34; } }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .term-glow, .cursor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="250" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <line class="term-glow" x1="22" y1="1.5" x2="838" y2="1.5" stroke="#0284C7" stroke-width="2"/>
+  <!-- Window chrome bar -->
+  <path d="M1 17C1 8.163 8.163 1 17 1H843C851.837 1 859 8.163 859 17V39H1V17Z" fill="#F1F5F9"/>
+  <line x1="1" y1="39" x2="859" y2="39" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56"/>
+  <circle cx="42" cy="20" r="5.5" fill="#FFBD2E"/>
+  <circle cx="60" cy="20" r="5.5" fill="#27C93F"/>
+  <text x="430" y="24" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#64748B">himanshu@mac — zsh — 86×12</text>
+
+  <!-- Terminal Lines (single <text> + <tspan> per line for exact monospace spacing) -->
+  <g class="mono" font-size="12.8">
+    <text x="26" y="68" xml:space="preserve"><tspan fill="#059669" font-weight="700">➜</tspan>  <tspan fill="#0284C7" font-weight="600">~</tspan>  <tspan fill="#0F172A">cat profile.json</tspan></text>
+    <text x="26" y="94" xml:space="preserve"><tspan fill="#64748B">{ </tspan><tspan fill="#4F46E5">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#334155">"Full-Stack, macOS &amp; Android Developer"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#4F46E5">"edu"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#334155">"B.Tech CSE '26 · Invertis (8.5 CGPA)"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="42" y="119" xml:space="preserve"><tspan fill="#4F46E5">"shipping"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#059669">["DroidDock", "OneBuds", "Dayfold", "PlayCircle", "FastDrop", "Kharcha"]</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="42" y="144" xml:space="preserve"><tspan fill="#4F46E5">"principles"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#334155">["Local-first", "Zero bloat", "Native feel", "End-to-end ownership"]</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="42" y="169" xml:space="preserve"><tspan fill="#4F46E5">"learning"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#D97706">["System Design", "Distributed Backends", "Cloud Architecture"]</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="42" y="194" xml:space="preserve"><tspan fill="#4F46E5">"motto"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#334155">"First solve the problem, then write the code."</tspan><tspan fill="#64748B"> }</tspan></text>
+    <text x="26" y="225" xml:space="preserve"><tspan fill="#059669" font-weight="700">➜</tspan>  <tspan fill="#0284C7" font-weight="600">~</tspan>  <tspan fill="#475569">ready to build something memorable</tspan></text>
+    <rect class="cursor" x="342" y="212" width="8.5" height="16" rx="1.5" fill="#0284C7"/>
+  </g>
+</svg>

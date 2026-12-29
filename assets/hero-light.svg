@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" fill="none" role="img" aria-label="Himanshu Singh — Full-Stack, macOS and Android Developer">
+  <defs>
+    <clipPath id="heroClip-light">
+      <rect x="1" y="1" width="898" height="268" rx="20"/>
+    </clipPath>
+    <linearGradient id="heroGrad-light" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="titleGrad-light" x1="48" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="borderGrad-light" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.50"/>
+    </linearGradient>
+    <pattern id="heroGrid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="rgba(15,23,42,0.055)"/>
+    </pattern>
+    <filter id="orbBlur-light" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: 68px 46px; }
+      .ring { animation: pulseRing 2.2s ease-out infinite; transform-origin: 68px 46px; }
+      .spin-slow { animation: spin 28s linear infinite; transform-origin: 735px 135px; }
+      .spin-rev { animation: spinRev 20s linear infinite; transform-origin: 735px 135px; }
+      .float { animation: floatY 5.5s ease-in-out infinite; }
+      .blink { animation: blink 1.1s steps(1, end) infinite; }
+      .orb-a { animation: driftA 11s ease-in-out infinite; }
+      .orb-b { animation: driftB 13s ease-in-out infinite; }
+      .fade-1 { opacity: 1; }
+      .fade-2 { opacity: 1; }
+      .fade-3 { opacity: 1; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+      @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.85; } 100% { transform: scale(2.8); opacity: 0; } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes floatY { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @keyframes driftA { 0%,100% { transform: translate(0px,0px); } 50% { transform: translate(26px,18px); } }
+      @keyframes driftB { 0%,100% { transform: translate(0px,0px); } 50% { transform: translate(-24px,-16px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .ring, .spin-slow, .spin-rev, .float, .blink, .orb-a, .orb-b { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip-light)">
+    <!-- Base gradient -->
+    <rect x="0" y="0" width="900" height="270" fill="url(#heroGrad-light)"/>
+    <!-- Ambient drifting orbs -->
+    <g filter="url(#orbBlur-light)" opacity="0.18">
+      <circle class="orb-a" cx="170" cy="40" r="145" fill="#38BDF8"/>
+      <circle class="orb-b" cx="760" cy="145" r="155" fill="#818CF8"/>
+      <circle cx="510" cy="260" r="120" fill="#34D399"/>
+    </g>
+    <!-- Crisp dot grid -->
+    <rect x="0" y="0" width="900" height="270" fill="url(#heroGrid-light)"/>
+    <!-- Subtle top sheen line -->
+    <line x1="80" y1="1.5" x2="820" y2="1.5" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.5"/>
+
+    <!-- Live Status Pill -->
+    <g class="fade-1">
+      <rect x="48" y="31" width="242" height="30" rx="15" fill="rgba(5,150,105,0.10)" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+      <circle class="ring" cx="68" cy="46" r="4" fill="#059669"/>
+      <circle class="pulse" cx="68" cy="46" r="4" fill="#059669"/>
+      <text x="82" y="50.5" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#059669">OPEN TO SWE ROLES · 2026</text>
+    </g>
+
+    <!-- Main Name -->
+    <g class="fade-2">
+      <text x="48" y="128" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad-light)">Himanshu Singh</text>
+      <text x="50" y="162" class="sans" font-size="19.5" font-weight="500" fill="#334155">Product-minded engineer shipping across Web, macOS &amp; Android</text>
+    </g>
+
+    <!-- Terminal prompt tagline + blinking cursor -->
+    <g class="fade-3">
+      <rect x="48" y="186" width="510" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="64" y="213" class="mono" font-size="13.5" xml:space="preserve"><tspan font-weight="600" fill="#0284C7">~/himanshu</tspan><tspan fill="#64748B"> ❯ </tspan><tspan fill="#334155">TypeScript · Next.js · Rust · Swift · Kotlin</tspan></text>
+      <rect class="blink" x="534" y="200" width="8" height="17" rx="1.5" fill="#0284C7"/>
+    </g>
+
+    <!-- Right-side animated orbital craft emblem (Web ↔ macOS ↔ Android) -->
+    <g class="float">
+      <circle cx="735" cy="135" r="88" stroke="rgba(15,23,42,0.10)" stroke-width="1.2"/>
+      <g class="spin-slow">
+        <circle cx="735" cy="135" r="88" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="10 14 36 18" stroke-linecap="round"/>
+        <circle cx="735" cy="47" r="5" fill="#0284C7"/>
+        <circle cx="823" cy="135" r="4" fill="#4F46E5"/>
+      </g>
+      <g class="spin-rev">
+        <circle cx="735" cy="135" r="62" stroke="#4F46E5" stroke-opacity="0.50" stroke-width="1.5" stroke-dasharray="6 10 24 14" stroke-linecap="round"/>
+        <circle cx="673" cy="135" r="4.5" fill="#059669"/>
+      </g>
+      <!-- Center glass badge -->
+      <circle cx="735" cy="135" r="38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="735" y="143" text-anchor="middle" class="mono" font-size="22" font-weight="800" fill="#0284C7">&lt;/&gt;</text>
+
+      <!-- Floating platform chips -->
+      <g transform="translate(626, 200)">
+        <rect width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#0284C7"/>
+        <text x="23" y="16" class="mono" font-size="10.5" font-weight="600" fill="#334155">Web</text>
+      </g>
+      <g transform="translate(768, 42)">
+        <rect width="74" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#4F46E5"/>
+        <text x="23" y="16" class="mono" font-size="10.5" font-weight="600" fill="#334155">macOS</text>
+      </g>
+      <g transform="translate(762, 204)">
+        <rect width="84" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <circle cx="14" cy="12" r="3.5" fill="#059669"/>
+        <text x="23" y="16" class="mono" font-size="10.5" font-weight="600" fill="#334155">Android</text>
+      </g>
+    </g>
+
+    <!-- Bottom signature meta strip -->
+    <text x="48" y="253" class="mono" font-size="11" fill="#64748B">@himanshudev28  ·  B.Tech CSE '26 (8.5 CGPA)  ·  Gorakhpur, India</text>
+  </g>
+  <rect x="1" y="1" width="898" height="268" rx="20" stroke="url(#borderGrad-light)" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="18" viewBox="0 0 900 18" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="divGrad-dark" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.50"/>
+      <stop offset="80%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divPulse-dark" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sweep { animation: sweep 5.5s ease-in-out infinite; }
+      @keyframes sweep {
+        0% { transform: translateX(-200px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) { .sweep { animation: none; opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="0" y="8.5" width="900" height="1" fill="url(#divGrad-dark)"/>
+  <rect class="sweep" x="0" y="7.5" width="180" height="3" rx="1.5" fill="url(#divPulse-dark)"/>
+</svg>

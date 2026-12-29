@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="206" viewBox="0 0 424 206" fill="none" role="img" aria-label="Dayfold — Calm 8-view daily planner · live demo">
+  <defs>
+    <clipPath id="clip-dayfold-light"><rect x="1" y="1" width="422" height="204" rx="16"/></clipPath>
+    <radialGradient id="glow-dayfold-light" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .pkt { animation: pkt 2.2s linear infinite; }
+      .pkt2 { animation: pkt 2.2s linear infinite 1.1s; }
+      .wave1 { animation: wave 2.8s ease-out infinite; transform-origin: 356px 56px; }
+      .wave2 { animation: wave 2.8s ease-out infinite 1.0s; transform-origin: 356px 56px; }
+      .eq1 { animation: eq 1.1s ease-in-out infinite; transform-origin: center bottom; transform-box: fill-box; }
+      .eq2 { animation: eq 0.9s ease-in-out infinite 0.2s; transform-origin: center bottom; transform-box: fill-box; }
+      .eq3 { animation: eq 1.3s ease-in-out infinite 0.4s; transform-origin: center bottom; transform-box: fill-box; }
+      .eq4 { animation: eq 1.0s ease-in-out infinite 0.1s; transform-origin: center bottom; transform-box: fill-box; }
+      .eq5 { animation: eq 1.2s ease-in-out infinite 0.3s; transform-origin: center bottom; transform-box: fill-box; }
+      .playhead { animation: playhead 4.2s linear infinite; }
+      .dial { animation: dial 9s linear infinite; transform-origin: 360px 58px; }
+      @keyframes pkt { 0% { opacity: 0; transform: translateX(0px); } 20% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translateX(30px); } }
+      @keyframes wave { 0% { transform: scale(0.75); opacity: 0.75; } 100% { transform: scale(1.65); opacity: 0; } }
+      @keyframes eq { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @keyframes playhead { 0% { transform: translateX(0px); } 100% { transform: translateX(62px); } }
+      @keyframes dial { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .pkt,.pkt2,.wave1,.wave2,.eq1,.eq2,.eq3,.eq4,.eq5,.playhead,.dial { animation: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-dayfold-light)">
+    <rect x="0" y="0" width="424" height="206" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="424" height="206" fill="url(#glow-dayfold-light)"/>
+    <line x1="22" y1="1.5" x2="402" y2="1.5" stroke="#D97706" stroke-opacity="0.55" stroke-width="2"/>
+
+    <!-- Badge -->
+    <rect x="22" y="20" width="110" height="22" rx="11" fill="rgba(217,119,6,0.10)" stroke="#D97706" stroke-opacity="0.40" stroke-width="1"/>
+    <circle cx="33" cy="31" r="3" fill="#D97706"/>
+    <text x="42" y="34.8" class="mono" font-size="10" font-weight="700" letter-spacing="0.4" fill="#D97706">PRODUCTIVITY</text>
+
+    <!-- Bespoke mini animated illustration -->
+    
+      <g>
+        <circle cx="360" cy="58" r="24" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="4"/>
+        <circle cx="360" cy="58" r="24" stroke="#D97706" stroke-width="4" stroke-dasharray="96 60" stroke-linecap="round" transform="rotate(-90 360 58)"/>
+        <g class="dial">
+          <circle cx="360" cy="34" r="3.6" fill="#0284C7"/>
+        </g>
+        <circle cx="360" cy="58" r="3.5" fill="#D97706"/>
+        <line x1="360" y1="58" x2="360" y2="45" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+        <line x1="360" y1="58" x2="371" y2="62" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    
+
+    <!-- Title & copy -->
+    <text x="22" y="76" class="sans" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#0F172A">Dayfold</text>
+    <text x="22" y="96" class="mono" font-size="11.5" font-weight="600" fill="#D97706">Calm 8-view daily planner · live demo</text>
+    <text x="22" y="122" class="sans" font-size="13" fill="#475569">60fps drag-and-drop timeline, calendar, plans,</text>
+    <text x="22" y="140" class="sans" font-size="13" fill="#475569">habits, money &amp; illustrated animated views.</text>
+
+    <!-- Tech pills -->
+    <rect x="22" y="160" width="90" height="24" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="67.0" y="176" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#334155">Next.js 15</text><rect x="120" y="160" width="61" height="24" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="150.5" y="176" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#334155">Framer</text><rect x="189" y="160" width="54" height="24" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="216.0" y="176" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#334155">TS</text>
+
+    <!-- Bottom-right arrow / meta -->
+    <text x="402" y="176" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#475569">Live Demo ↗</text>
+  </g>
+  <rect x="1" y="1" width="422" height="204" rx="16" stroke="#E2E8F0" stroke-width="1.2"/>
+</svg>
