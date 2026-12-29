@@ -9,6 +9,7 @@
 
 <!-- Quick Action Buttons -->
 <p align="center">
+  <a href="https://himanshudev1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/himanshu2807"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:himanshu28071994@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
   <a href="https://himanshudev28.github.io/DroidDockWebsite/"><img src="https://img.shields.io/badge/Flagship_App-DroidDock-0284C7?style=for-the-badge&logo=apple&logoColor=white" alt="DroidDock" /></a>
@@ -23,7 +24,6 @@
   <a href="#tech-stack"><b>Stack</b></a> &nbsp;·&nbsp;
   <a href="#experience"><b>Experience</b></a> &nbsp;·&nbsp;
   <a href="#telemetry"><b>Telemetry</b></a> &nbsp;·&nbsp;
-  <a href="#roadmap"><b>2026 Goals</b></a> &nbsp;·&nbsp;
   <a href="#connect"><b>Connect</b></a>
 </p>
 
@@ -53,7 +53,7 @@ I'm **Himanshu Singh**, a **B.Tech CSE graduate (2026, CGPA 8.5)** from Invertis
 <br/>
 
 - **Snapshot:** Full-Stack, macOS & Android engineer · B.Tech CSE '26 (**8.5 CGPA**) · Available for **SWE / Full-Stack / Frontend** roles
-- **Experience:** Frontend Web Dev Intern (**Elevatifier Pvt Ltd**), AI Azure Intern (**Microsoft × Edunet**), Full-Stack Intern (**EduSkills**)
+- **Experience:** Frontend Web Dev Intern (**Elevatifier Pvt Ltd**), AI Azure Virtual Intern (**Edunet Foundation**), Web Full Stack Virtual Intern (**EduSkills**)
 - **Proof of work:** Built and shipped a native SwiftUI + Rust macOS/Android bridge ([DroidDock](https://github.com/himanshudev28/MacDroid)), a zero-dependency BLE macOS app ([OneBuds](https://github.com/himanshudev28/OneBuds)), and multiple full-stack SaaS apps ([SeatSync](https://seat-sync-five.vercel.app/), [Dayfold](https://dayfold-nine.vercel.app), [Folio](https://book-flip-folio.vercel.app))
 - **Fastest way to reach me:** [himanshu28071994@gmail.com](mailto:himanshu28071994@gmail.com) · [LinkedIn](https://linkedin.com/in/himanshu2807)
 
@@ -227,36 +227,36 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
 <p align="center">
   <sub><b>LANGUAGES</b></sub><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,kotlin,swift,rust,python,java,cpp,html,css&perline=10&theme=dark" alt="Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ckotlin%2Cswift%2Crust%2Cpython%2Cjava%2Ccpp%2Chtml%2Ccss&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ckotlin%2Cswift%2Crust%2Cpython%2Cjava%2Ccpp%2Chtml%2Ccss&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Ckotlin%2Cswift%2Crust%2Cpython%2Cjava%2Ccpp%2Chtml%2Ccss&perline=10&theme=dark" alt="Languages" />
   </picture>
 </p>
 
 <p align="center">
   <sub><b>WEB FRONTEND</b></sub><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,redux,bootstrap&perline=10&theme=dark" alt="Frontend" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cvite%2Credux%2Cbootstrap&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cvite%2Credux%2Cbootstrap&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cvite%2Credux%2Cbootstrap&perline=10&theme=dark" alt="Frontend" />
   </picture>
 </p>
 
 <p align="center">
   <sub><b>BACKEND, DATA &amp; NATIVE</b></sub><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase,prisma,tauri,electron&perline=10&theme=dark" alt="Backend and Native" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Csupabase%2Cfirebase%2Cprisma%2Ctauri%2Celectron&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Csupabase%2Cfirebase%2Cprisma%2Ctauri%2Celectron&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpostgres%2Cmongodb%2Csupabase%2Cfirebase%2Cprisma%2Ctauri%2Celectron&perline=10&theme=dark" alt="Backend and Native" />
   </picture>
 </p>
 
 <p align="center">
   <sub><b>TOOLS &amp; INFRASTRUCTURE</b></sub><br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode,androidstudio,postman,figma,linux&perline=10&theme=dark" alt="Tools and Infrastructure" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Cvercel%2Cvscode%2Candroidstudio%2Cpostman%2Cfigma%2Clinux&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Cvercel%2Cvscode%2Candroidstudio%2Cpostman%2Cfigma%2Clinux&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cdocker%2Cvercel%2Cvscode%2Candroidstudio%2Cpostman%2Cfigma%2Clinux&perline=10&theme=dark" alt="Tools and Infrastructure" />
   </picture>
 </p>
 
@@ -287,25 +287,31 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
 <summary><b>Frontend Web Developer Intern</b> · Elevatifier Pvt Ltd</summary>
 <br/>
 
-- Built responsive, accessible interfaces with **React.js** and **Tailwind CSS**
-- Integrated REST APIs and sharpened interaction performance & UX polish
-- Collaborated through pull requests, code reviews, and modern GitHub workflows
+*Jun 2025 – Jul 2025 · Remote*
+
+- Contributed to building and optimizing responsive interfaces with **React.js**, **Tailwind CSS** and **JavaScript**
+- Worked with my mentor and team to integrate APIs, improve user experience and keep it smooth across devices
+- Gained hands-on experience with GitHub, debugging and real-time problem solving
 </details>
 
 <details>
-<summary><b>AI Azure Intern</b> · Microsoft × Edunet Foundation</summary>
+<summary><b>AI Azure Virtual Intern</b> · Edunet Foundation (with Microsoft and AICTE)</summary>
 <br/>
 
-- Explored **Azure AI Services** and applied machine learning fundamentals
-- Designed cloud-backed AI prototypes and evaluation workflows
+*May 2025 – Jun 2025 · Remote*
+
+- Completed a 4-week virtual internship on AI and **Microsoft Azure**
+- Gained foundational exposure to **Azure AI services** and core machine learning concepts through guided modules
 </details>
 
 <details>
-<summary><b>Full Stack Developer Intern</b> · EduSkills</summary>
+<summary><b>Web Full Stack Developer Virtual Intern</b> · EduSkills (AICTE)</summary>
 <br/>
 
-- Shipped responsive web applications with **HTML, CSS, and JavaScript**
-- Delivered end-to-end practical assignments on tight timelines
+*Apr 2025 – Jun 2025 · Remote*
+
+- Learned to build interactive, responsive web applications with **HTML, CSS and JavaScript** through a training program
+- Applied it to practical assignments and projects
 </details>
 
 <br/>
@@ -314,7 +320,7 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
 - 🎓 B.Tech in Computer Science &amp; Engineering — **CGPA 8.5** (Invertis University, '26)
 - 🥈 **Second Prize**, Robo Rumble
 - 👨‍💻 **Tech Committee Member** &amp; UI/UX / digital content contributor
-- 🤖 Completed the **Microsoft × Edunet AI Azure Internship**
+- 🤖 Completed the **Edunet Foundation AI Azure virtual internship** (with Microsoft and AICTE)
 
 <p align="center">
   <picture>
@@ -358,13 +364,6 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
     <img src="./assets/divider-dark.svg" alt="" width="100%" />
   </picture>
 </p>
-
-## Roadmap
-
-- [ ] Launch a flagship SaaS product publicly
-- [ ] Contribute meaningfully to major open-source repos
-- [ ] Go deeper into backend engineering &amp; distributed system design
-- [ ] Join a high-bar software engineering team in 2026
 
 ## Connect
 
