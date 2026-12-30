@@ -204,12 +204,12 @@ About <b>2.2 MB</b> (~14 MB RAM, 0.0% idle CPU) with <b>zero</b> third-party dep
 <!-- RECENT:START -->
 | Repo | Language | Summary | Updated |
 | :--- | :--- | :--- | :---: |
-| [**DroidDockWebsite**](https://github.com/himanshudev28/DroidDockWebsite) | `TypeScript` | Active repository — open to explore code and README. | Dec 29 |
-| [**friedandcrispy**](https://github.com/himanshudev28/friedandcrispy) | `TypeScript` | Active repository — open to explore code and README. | Dec 29 |
+| [**portfolio1**](https://github.com/himanshudev28/portfolio1) | `TypeScript` | Active repository — open to explore code and README. | Dec 29 |
+| [**seat-sync**](https://github.com/himanshudev28/seat-sync) | `TypeScript` | Event ticketing platform with interactive seat selection, QR-code tickets and an… | Dec 29 |
+| [**kharcha**](https://github.com/himanshudev28/kharcha) | `Kotlin` | Kharcha: private, offline expense tracker for India. Reads bank SMS and UPI app n… | Dec 29 |
+| [**name-clicky**](https://github.com/himanshudev28/name-clicky) | `Swift` | MacPilot — menu-bar AI assistant that controls your Mac via your Claude Code logi… | Dec 29 |
+| [**PurePlay**](https://github.com/himanshudev28/PurePlay) | `TypeScript` | PurePlay is a free, ad-free online music player built for a clean, fast, and unin… | Dec 29 |
 | [**MacDroid**](https://github.com/himanshudev28/MacDroid) | `Rust` | DroidDock: your Android phone on your Mac. Notifications, clipboard, files, messa… | Dec 29 |
-| [**dayfold**](https://github.com/himanshudev28/dayfold) | `TypeScript` | Interactive daily planner web app built with Next.js 15, TypeScript, Tailwind CSS… | Dec 27 |
-| [**FastDrop**](https://github.com/himanshudev28/FastDrop) | `Kotlin` | ⚡ Fast offline file sharing between Android phones, Android TVs and any browser —… | Dec 25 |
-| [**kharcha**](https://github.com/himanshudev28/kharcha) | `Kotlin` | Kharcha: private, offline expense tracker for India. Reads bank SMS and UPI app n… | Dec 24 |
 <!-- RECENT:END -->
 
 </details>
